@@ -1,3 +1,0 @@
-IMAGENS DESTA PASTA
-rosa.png -> rosa branca com caule e folhas (900x1500, fundo transparente). Ja vem pronta; para usar outra, troque por um PNG transparente com o mesmo nome e proporcao 3:5.
-foto1.jpg ... foto6.jpg -> fotos da Anne (quadradas, ~1000x1000 px, ate 250 KB). Tambem funcionam .jpeg, .png e .webp.
